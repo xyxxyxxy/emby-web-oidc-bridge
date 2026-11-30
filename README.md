@@ -103,7 +103,6 @@ services:
       DATABASE_PATH: /data/users.db
     volumes:
       - bridge-data:/data
-    read_only: true
     security_opt:
       - no-new-privileges:true
 
