@@ -52,6 +52,6 @@ Browser → Reverse Proxy (TLS) → oauth2-proxy → emby-web-oidc-bridge → Em
 
 ## Notes
 
-- The bridge container runs as read-only with no-new-privileges for security.
+- The bridge container runs with no-new-privileges.
 - The `bridge-data` volume persists the SQLite database across restarts.
 - Emby is not included in this compose file — point `EMBY_API_URL` to your existing Emby instance.

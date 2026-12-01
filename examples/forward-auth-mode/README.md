@@ -54,7 +54,7 @@ Browser → Caddy → (auth subrequest: oauth2-proxy) → emby-web-oidc-bridge �
 ## Notes
 
 - Caddy handles TLS automatically via Let's Encrypt.
-- The bridge container runs as read-only with no-new-privileges for security.
+- The bridge container runs with no-new-privileges.
 - The `bridge-data` volume persists the SQLite database across restarts.
 - Emby is not included in this compose file — point `EMBY_API_URL` to your existing Emby instance.
 - Profile image sync is available in this mode via JWT ID token extraction (the `Authorization` header carries the ID token with the `picture` claim).
